@@ -1,0 +1,11 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# VS Code personal settings
+.vscode/
+
+# OS junk
+.DS_Store
+Thumbs.db
